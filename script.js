@@ -547,8 +547,8 @@ function initEnquiryForm() {
   const form = document.getElementById('enquiryForm');
   if (!form) return;
 
-  // Paste your deployed Google Apps Script Web App URL here:
-  const GOOGLE_SHEET_WEBHOOK_URL = '';
+  // Deployed Google Apps Script Web App URL (saves directly to Portfolio Enquiries Sheet + emails rahamathalikhanj@gmail.com)
+  const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxSq5VrZhc2cqgMa-Dc4YX4LLw_WAdHx6TYbUFZw93pVxMnwbdIb7nb0m8aQ1mHzxIq/exec';
 
   const submitBtn = document.getElementById('enqSubmitBtn');
   const statusEl = document.getElementById('enqStatus');
