@@ -117,13 +117,20 @@ function initNavbar() {
     });
   });
 
-  // Dedicated smooth scroll for all "Hire Me" contact links
-  document.querySelectorAll('a[href="#contact"]').forEach(anchor => {
+  // Dedicated smooth scroll for all "Hire Me" & "Enquiry" links
+  document.querySelectorAll('a[href="#contact"], a[href="#enquiryForm"]').forEach(anchor => {
     anchor.addEventListener('click', (e) => {
-      const contactSection = document.getElementById('contact');
-      if (contactSection) {
+      const targetId = anchor.getAttribute('href').slice(1);
+      const targetEl = document.getElementById(targetId);
+      if (targetEl) {
         e.preventDefault();
-        contactSection.scrollIntoView({ behavior: 'smooth' });
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (targetId === 'enquiryForm') {
+          setTimeout(() => {
+            const nameInput = document.getElementById('enqName');
+            if (nameInput) nameInput.focus({ preventScroll: true });
+          }, 500);
+        }
         if (window.innerWidth <= 1120 && navLinksContainer) {
           navLinksContainer.style.display = 'none';
         }
