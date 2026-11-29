@@ -25,7 +25,7 @@
 - **AI & Automation**: LLM APIs (Gemini, OpenAI), pgvector RAG, On-Device Gemini Nano & ONNX Runtime, WhatsApp Business Cloud API, n8n, Dify.
 
 ## Flagship Products & Case Studies
-- **Ominaigo™ / GoLog Transit & MQTT Fleet Telemetry**: https://www.rahamathalikhan.com/projects/ominaigo-transit-telemetry.html | Product: https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html
+- **Ominaigo™ / GoLog Port, Courier, 3PL & MQTT Fleet Telemetry** (Ports & Container Drayage, Express Couriers & ePOD, 3PL Freight Haulage, Cold-Chain IoT): https://www.rahamathalikhan.com/projects/ominaigo-transit-telemetry.html | Product: https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html
 - **Ajman Taxi & Sixth Limo (Dubai, UAE)**: https://www.rahamathalikhan.com/projects/ajman-taxi.html | Product: https://www.rahamathalikhan.com/products/taxi-booking-ride-hailing-app.html
 - **Vimo Services Limousine & Accessible Transport (Singapore)**: https://www.rahamathalikhan.com/projects/vimo-services.html | Product: https://www.rahamathalikhan.com/products/limousine-chauffeur-booking-software.html
 - **TripeXL.AI Corporate Mobility & Telematics**: https://www.rahamathalikhan.com/projects/tripexl-corporate-mobility.html | Product: https://www.rahamathalikhan.com/products/corporate-fleet-dispatch-driver-telematics.html
