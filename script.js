@@ -12,8 +12,23 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjectsFilter();
   initModals();
   initEnquiryForm();
+  initFloatingWhatsApp();
   initAnalyticsTracking();
 });
+
+/* Sticky Floating WhatsApp CTA across all pages */
+function initFloatingWhatsApp() {
+  if (document.querySelector('.whatsapp-float')) return;
+  const wa = document.createElement('a');
+  wa.className = 'whatsapp-float';
+  const pageTitle = document.title.split('|')[0].trim();
+  wa.href = `https://wa.me/918015581405?text=${encodeURIComponent('Hi Rahamath, I visited your page (' + pageTitle + ') and would like a project quote.')}`;
+  wa.target = '_blank';
+  wa.rel = 'noopener noreferrer';
+  wa.setAttribute('aria-label', 'Chat with Rahamath Alikhan on WhatsApp');
+  wa.innerHTML = '<i class="fa-brands fa-whatsapp"></i><span>WhatsApp Quote</span>';
+  document.body.appendChild(wa);
+}
 
 /* Scroll Progress Bar */
 function initScrollProgress() {
