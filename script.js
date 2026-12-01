@@ -124,16 +124,23 @@ function initNavbar() {
     });
   });
 
+  const closeMobileMenu = () => {
+    if (!navLinksContainer) return;
+    navLinksContainer.classList.remove('mobile-open');
+    if (mobileToggle) {
+      mobileToggle.setAttribute('aria-expanded', 'false');
+      mobileToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+  };
+
   navLinks.forEach(link => {
     link.addEventListener('click', () => {
-      if (window.innerWidth <= 1120 && navLinksContainer) {
-        navLinksContainer.style.display = 'none';
-      }
+      closeMobileMenu();
     });
   });
 
-  // Dedicated smooth scroll for all "Hire Me" & "Enquiry" links
-  document.querySelectorAll('a[href="#contact"], a[href="#enquiryForm"]').forEach(anchor => {
+  // Dedicated smooth scroll for all "Hire Me", "Enquiry" & "App Clones" links
+  document.querySelectorAll('a[href="#contact"], a[href="#enquiryForm"], a[href="#solutions-clones"]').forEach(anchor => {
     anchor.addEventListener('click', (e) => {
       const targetId = anchor.getAttribute('href').slice(1);
       const targetEl = document.getElementById(targetId);
@@ -146,29 +153,33 @@ function initNavbar() {
             if (nameInput) nameInput.focus({ preventScroll: true });
           }, 500);
         }
-        if (window.innerWidth <= 1120 && navLinksContainer) {
-          navLinksContainer.style.display = 'none';
-        }
+        closeMobileMenu();
       }
     });
   });
 
-  if (mobileToggle) {
-    mobileToggle.addEventListener('click', () => {
-      if (navLinksContainer.style.display === 'flex') {
-        navLinksContainer.style.display = 'none';
-      } else {
-        navLinksContainer.style.display = 'flex';
-        navLinksContainer.style.flexDirection = 'column';
-        navLinksContainer.style.position = 'absolute';
-        navLinksContainer.style.top = '100%';
-        navLinksContainer.style.left = '0';
-        navLinksContainer.style.right = '0';
-        navLinksContainer.style.background = 'rgba(255, 255, 255, 0.98)';
-        navLinksContainer.style.backdropFilter = 'blur(20px)';
-        navLinksContainer.style.padding = '1.5rem';
-        navLinksContainer.style.gap = '1rem';
-        navLinksContainer.style.borderBottom = '1px solid #E2E8F0'; navLinksContainer.style.boxShadow = '0 12px 24px rgba(15, 23, 42, 0.08)';
+  if (mobileToggle && navLinksContainer) {
+    mobileToggle.setAttribute('aria-expanded', 'false');
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = navLinksContainer.classList.toggle('mobile-open');
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
+      mobileToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    document.addEventListener('click', (e) => {
+      if (navLinksContainer.classList.contains('mobile-open') &&
+          !navLinksContainer.contains(e.target) &&
+          !mobileToggle.contains(e.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 1240) {
+        closeMobileMenu();
       }
     });
   }
