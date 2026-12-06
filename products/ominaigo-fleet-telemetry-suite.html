@@ -37,86 +37,86 @@
   <!-- JSON-LD Structured Data: Product & Breadcrumbs -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.rahamathalikhan.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://www.rahamathalikhan.com/#products-showcase"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Ominaigo Fleet Telemetry & Transit Suite",
-            "item": "https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html"
-          }
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.rahamathalikhan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.rahamathalikhan.com/#products-showcase"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ominaigo Fleet Telemetry & Transit Suite",
+          "item": "https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html#software",
+      "name": "Ominaigo™ Enterprise Transit & MQTT Fleet Telemetry Suite",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web, Linux Docker",
+      "description": "Enterprise-grade MQTT fleet telemetry, driver companion app, and dispatch software engineered for ports & container terminals (port drayage, yard management), couriers & express parcel last-mile delivery (ePOD), 3PL freight haulage, cold-chain logistics, and commercial transit fleets across UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Singapore, India, and globally.",
+      "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.rahamathalikhan.com/#person",
+        "name": "Rahamath Alikhan J"
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.rahamathalikhan.com/products/ominaigo-fleet-telemetry-suite.html#software",
-        "name": "Ominaigo™ Enterprise Transit & MQTT Fleet Telemetry Suite",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Android, iOS, Web, Linux Docker",
-        "description": "Enterprise-grade MQTT fleet telemetry, driver companion app, and dispatch software engineered for ports & container terminals (port drayage, yard management), couriers & express parcel last-mile delivery (ePOD), 3PL freight haulage, cold-chain logistics, and commercial transit fleets across UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Singapore, India, and globally.",
-        "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
-        "author": {
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
           "@type": "Person",
-          "@id": "https://www.rahamathalikhan.com/#person",
           "name": "Rahamath Alikhan J"
         },
-        "offers": {
-          "@type": "Offer",
-          "price": "Custom Quote",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@type": "Person",
-            "name": "Rahamath Alikhan J"
+        "lowPrice": "300"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Ominaigo be used for port drayage, container trucking, and terminal yard management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ominaigo's TLS MQTT QoS 1 telemetry pipeline and Flutter Driver App support geofenced port gate-in/gate-out timestamps, container haulage dispatch, yard turnaround tracking, and offline batch GPS sync for ports such as Jebel Ali, Khalifa Port, Jeddah, Dammam, Hamad Port, Singapore, Chennai, and Tuticorin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ominaigo support courier companies, express parcel fleets, and last-mile ePOD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Courier and last-mile operators use Ominaigo for multi-stop parcel routing, QR/barcode scan-to-deliver, photo and digital signature electronic Proof of Delivery (ePOD), COD reconciliation, and automated WhatsApp customer delivery alerts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ominaigo integrate with existing 3PL ERPs, customs portals, or cold-chain IoT sensors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The .NET Core 8 Clean Architecture meta worker microservices and PostgreSQL 16 core integrate cleanly with ERP/WMS systems, customs clearance webhooks, and MQTT temperature/door IoT sensors for cold-chain and pharma fleets."
           }
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can Ominaigo be used for port drayage, container trucking, and terminal yard management?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Ominaigo's TLS MQTT QoS 1 telemetry pipeline and Flutter Driver App support geofenced port gate-in/gate-out timestamps, container haulage dispatch, yard turnaround tracking, and offline batch GPS sync for ports such as Jebel Ali, Khalifa Port, Jeddah, Dammam, Hamad Port, Singapore, Chennai, and Tuticorin."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Ominaigo support courier companies, express parcel fleets, and last-mile ePOD?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Courier and last-mile operators use Ominaigo for multi-stop parcel routing, QR/barcode scan-to-deliver, photo and digital signature electronic Proof of Delivery (ePOD), COD reconciliation, and automated WhatsApp customer delivery alerts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can Ominaigo integrate with existing 3PL ERPs, customs portals, or cold-chain IoT sensors?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The .NET Core 8 Clean Architecture meta worker microservices and PostgreSQL 16 core integrate cleanly with ERP/WMS systems, customs clearance webhooks, and MQTT temperature/door IoT sensors for cold-chain and pharma fleets."
-            }
-          }
-        ]
-      }
-    ]
-  }
+      ]
+    }
+  ]
+}
   </script>
 
   <!-- Google Fonts & Font Awesome Icons -->
@@ -217,7 +217,7 @@
         <div class="case-study-main">
 
           <div class="case-study-hero-img-box">
-            <img src="../assets/ajman-taxi-app.png" alt="Ominaigo enterprise fleet dispatch and MQTT vehicle telemetry platform interface" width="1200" height="630">
+            <img src="../assets/ajman-taxi-app.webp" alt="Ominaigo enterprise fleet dispatch and MQTT vehicle telemetry platform interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -323,6 +323,25 @@
             <a href="../projects/ominaigo-transit-telemetry.html" class="case-study-page-link">Read Ominaigo Case Study <i class="fa-solid fa-arrow-right"></i></a>
           </div>
 
+          <!-- FAQ Section (Matches FAQPage Schema 1:1) -->
+          <section class="case-study-section">
+            <h2><i class="fa-solid fa-circle-question" style="color:var(--accent-purple);"></i> Frequently Asked Questions</h2>
+            <div style="display:flex; flex-direction:column; gap:1rem;">
+              <div class="product-feature-box">
+                <h3 style="font-size:1.02rem;">Can Ominaigo be used for port drayage, container trucking, and terminal yard management?</h3>
+                <p>Yes. Ominaigo's TLS MQTT QoS 1 telemetry pipeline and Flutter Driver App support geofenced port gate-in/gate-out timestamps, container haulage dispatch, yard turnaround tracking, and offline batch GPS sync for ports such as Jebel Ali, Khalifa Port, Jeddah, Dammam, Hamad Port, Singapore, Chennai, and Tuticorin.</p>
+              </div>
+              <div class="product-feature-box">
+                <h3 style="font-size:1.02rem;">Does Ominaigo support courier companies, express parcel fleets, and last-mile ePOD?</h3>
+                <p>Yes. Courier and last-mile operators use Ominaigo for multi-stop parcel routing, QR/barcode scan-to-deliver, photo and digital signature electronic Proof of Delivery (ePOD), COD reconciliation, and automated WhatsApp customer delivery alerts.</p>
+              </div>
+              <div class="product-feature-box">
+                <h3 style="font-size:1.02rem;">Can Ominaigo integrate with existing 3PL ERPs, customs portals, or cold-chain IoT sensors?</h3>
+                <p>Yes. The .NET Core 8 Clean Architecture meta worker microservices and PostgreSQL 16 core integrate cleanly with ERP/WMS systems, customs clearance webhooks, and MQTT temperature/door IoT sensors for cold-chain and pharma fleets.</p>
+              </div>
+            </div>
+          </section>
+
           <!-- CTA Banner -->
           <div class="product-cta-banner">
             <h2>Ready to Deploy Ominaigo for Your Fleet or Logistics Business?</h2>
@@ -381,6 +400,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

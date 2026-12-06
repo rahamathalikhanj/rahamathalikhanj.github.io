@@ -1,0 +1,17 @@
+{
+  "name": "Rahamath Alikhan – Freelance App, Web, Logo & AI Developer",
+  "short_name": "Rahamath",
+  "description": "Senior Software Engineer offering Flutter & Native mobile apps, web development, logo design, MQTT fleet telemetry, and AI automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

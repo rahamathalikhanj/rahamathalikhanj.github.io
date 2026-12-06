@@ -371,7 +371,7 @@ function initModals() {
       title: 'Public Booking – Vimo Services',
       client: 'Singapore Limousine & Wheelchair Transport Services',
       type: 'Native Android Application (Kotlin)',
-      img: 'assets/vimo-app.png',
+      img: 'assets/vimo-app.webp',
       page: 'projects/vimo-services.html',
       summary: 'Premium chauffeur and limousine booking platform for corporate transportation, airport transfers, wedding charters, wheelchair-accessible transport, and special event bookings.',
       features: [
@@ -386,7 +386,7 @@ function initModals() {
       title: 'Ajman Taxi, Sixth Limo & Fytch',
       client: 'Dubai Technologies, UAE',
       type: 'Flutter Cross-Platform Mobility Platform',
-      img: 'assets/ajman-taxi-app.png',
+      img: 'assets/ajman-taxi-app.webp',
       page: 'projects/ajman-taxi.html',
       summary: 'Comprehensive taxi-booking platform for on-demand and scheduled rides in Dubai and UAE, catering to corporate and individual customers.',
       features: [
@@ -401,7 +401,7 @@ function initModals() {
       title: 'Road Assistant (Roadaider)',
       client: 'Roadaider On-Demand Platform',
       type: 'Native Android (Java)',
-      img: 'assets/roadaider-app.png',
+      img: 'assets/roadaider-app.webp',
       page: 'projects/roadaider.html',
       summary: 'On-demand roadside assistance mobile app enabling users to request emergency towing, battery jump-starts, fuel delivery, and flat tire service.',
       features: [
@@ -415,7 +415,7 @@ function initModals() {
       title: 'Fleet Transport Service (FTS Pro & EHS)',
       client: 'Enterprise Mobility Client',
       type: 'Flutter Enterprise Offline-First App',
-      img: 'assets/fts-fleet-app.png',
+      img: 'assets/fts-fleet-app.webp',
       page: 'projects/fts-fleet-transport.html',
       summary: 'Enterprise fleet transport management solution featuring multi-level vehicle approval matrices, maintenance tracking, and an offline-first driver app.',
       features: [
@@ -428,7 +428,7 @@ function initModals() {
       title: 'Public Booking (Woye Transport)',
       client: 'Woye Transport, Ethiopia',
       type: 'Native Android (Java & Jetpack Compose)',
-      img: 'assets/ajman-taxi-app.png',
+      img: 'assets/ajman-taxi-app.webp',
       page: 'projects/woye-transport.html',
       summary: 'On-demand ride-hailing app with real-time driver tracking and secure payments tailored for transport infrastructure in Ethiopia.',
       features: [
@@ -441,7 +441,7 @@ function initModals() {
       title: 'Digitization of Signal & Telecom Railway',
       client: 'Southern Railway, India',
       type: 'Native Android GIS App',
-      img: 'assets/fts-fleet-app.png',
+      img: 'assets/fts-fleet-app.webp',
       page: 'projects/railway-telecom-digitization.html',
       summary: 'Enterprise mobile app for digitizing railway signal infrastructure, telecom cabling, and station assets using map-based GIS visual asset tracking.',
       features: [
@@ -454,7 +454,7 @@ function initModals() {
       title: 'Ominaigo™ / GoLog – Enterprise Transit & MQTT Fleet Telemetry',
       client: 'Ominaigo / GoLog Transit & Logistics (GCC & Global)',
       type: 'Flutter Driver App + MQTT IoT + .NET Core 8 Microservices',
-      img: 'assets/ajman-taxi-app.png',
+      img: 'assets/ajman-taxi-app.webp',
       page: 'projects/ominaigo-transit-telemetry.html',
       summary: 'High-concurrency ride-hailing and delivery dispatch suite combining a 120Hz Flutter Driver App (Riverpod 2.5, Hive offline storage), TLS MQTT QoS 1 IoT vehicle telemetry ingestion, .NET Core 8 worker microservices, and 500+ Sqitch-governed PostgreSQL 16 routines.',
       features: [
@@ -468,7 +468,7 @@ function initModals() {
       title: 'TripeXL.AI™ – Enterprise On-Demand Ride Hailing & Driver Telematics',
       client: 'Corporate Fleet & Mobility Operators',
       type: 'Cross-Platform Flutter Mobile Suite + Telematics',
-      img: 'assets/fts-fleet-app.png',
+      img: 'assets/fts-fleet-app.webp',
       page: 'projects/tripexl-corporate-mobility.html',
       summary: 'Enterprise corporate ride-hailing and driver telemetry platform featuring multi-tier managerial approval gates, Uber/Careem-grade live GPS tracking, and mandatory pre-trip odometer inspections.',
       features: [
@@ -482,7 +482,7 @@ function initModals() {
       title: 'LogiFlow AI™ – Multi-Channel Logistics Operations & RAG CRM Engine',
       client: 'Global Freight Forwarding & 3PL Supply Chain',
       type: 'AI Operations Pipeline (pgvector + WhatsApp Cloud API + Next.js)',
-      img: 'assets/fts-fleet-app.png',
+      img: 'assets/fts-fleet-app.webp',
       page: 'projects/logiflow-logistics-crm.html',
       summary: 'Multi-channel AI operations pipeline unifying Zybo ERP, Microsoft Outlook Graph API, and WhatsApp Business with pgvector semantic RAG for zero-hallucination quote generation.',
       features: [
@@ -496,7 +496,7 @@ function initModals() {
       title: 'EduPulse™ – Interactive LMS & Student Learning Analytics Dashboard',
       client: 'Higher Education & EdTech Bootcamps',
       type: 'Native Android (Jetpack Compose, Kotlin, Target SDK 37)',
-      img: 'assets/vimo-app.png',
+      img: 'assets/vimo-app.webp',
       page: '#contact',
       summary: 'Modern Native Android learning management dashboard engineered with 100% Jetpack Compose and Kotlin Coroutines Flow for responsive education analytics and offline course delivery.',
       features: [
@@ -510,7 +510,7 @@ function initModals() {
       title: 'GeminiEdge™ – On-Device Edge GenAI Mobile Suite (Gemini Nano)',
       client: 'Privacy-Critical Enterprises & Field Operations',
       type: 'Edge AI Native Android (Gemini Nano & Android AICore)',
-      img: 'assets/vimo-app.png',
+      img: 'assets/vimo-app.webp',
       page: 'products/ai-workflow-automation-backend-engine.html',
       summary: 'Privacy-first, zero-cloud-latency generative AI running 100% locally on Android hardware using Google Gemini Nano foundation model and Android AICore system service.',
       features: [
@@ -518,6 +518,146 @@ function initModals() {
         'Hardware-accelerated NPU/GPU execution with negligible battery consumption.',
         'Zero data egress security adhering to strict enterprise NDA, GDPR, and HIPAA compliance.',
         '$0.00 cloud token cost architecture eliminating external API dependencies.'
+      ]
+    },
+    foodflow: {
+      title: 'FoodFlow – Multi-App On-Demand Delivery Platform',
+      client: 'Multi-Branch Cloud Kitchens & Fleet',
+      type: '4-in-1 Flutter Suite + Supabase Realtime',
+      img: 'assets/roadaider-app.webp',
+      page: 'projects/foodflow-delivery-ecosystem.html',
+      summary: 'High-concurrency four-application delivery ecosystem (Customer, Restaurant KDS, Rider, Admin) with sub-200ms Supabase Realtime synchronization and Stripe Connect payouts.',
+      features: [
+        'Sub-200ms order syncing between Customer App, Kitchen Display (KDS), and Delivery Riders.',
+        'Automated radius-based driver dispatch with live Google Maps ETA polylines.',
+        'Stripe Connect multi-merchant commission splitting and promo coupon engine.',
+        'Riverpod 2.5 reactive state management with instant FCM push alerts.'
+      ]
+    },
+    patternpulse: {
+      title: 'PatternPulse – On-Device AI Stock Screener',
+      client: 'FinTech & Algorithmic Trading Desk',
+      type: 'Flutter Desktop & Mobile + ONNX Runtime AI',
+      img: 'assets/fts-fleet-app.webp',
+      page: 'projects/patternpulse-stock-analyzer.html',
+      summary: 'Local on-device 170MB+ ONNX deep learning vision model detecting classical candlestick chart patterns across live market feeds with sub-20ms inference speed.',
+      features: [
+        'Sub-20ms on-device ONNX Runtime pattern inference running inside dedicated Dart Isolates.',
+        'Detects breakouts, flags, head-and-shoulders, and reversal candlestick setups.',
+        'Zero cloud GPU inference cost with 60fps custom financial canvas rendering.',
+        'Unified Flutter codebase deployed across Android, iOS, macOS, and Windows.'
+      ]
+    },
+    tnnow: {
+      title: 'TN NOW – Hyperlocal Civic Discovery Engine',
+      client: 'TN NOW Regional Media Network',
+      type: 'Flutter Material 3 + Go 1.22+ Microservices',
+      img: 'assets/ajman-taxi-app.webp',
+      page: 'projects/tn-now-hyperlocal-platform.html',
+      summary: 'Ultra-responsive regional civic media & vertical video reels platform backed by high-throughput Go ServeMux microservices, PostgreSQL 16 tsvector search, and Redis 7.',
+      features: [
+        'District & taluk hyperlocal news feeds with 60fps vertical short-video reels via Cloudflare R2.',
+        'Native Go 1.22+ API backend engineered for viral breaking-news traffic spikes.',
+        'PostgreSQL 16 full-text search with Redis 7 caching and rate limiting.',
+        'Full multilingual Tamil & English UTF-8 typography and instant push alerts.'
+      ]
+    },
+    doctorhelp: {
+      title: 'DoctorHelp – Telemedicine & Clinic EHR Platform',
+      client: 'Multi-Specialty Clinics & Healthcare Networks',
+      type: 'Flutter + Web EHR & Video Consults',
+      img: 'assets/vimo-app.webp',
+      page: 'projects/doctorhelp-healthcare-ehr.html',
+      summary: 'Comprehensive patient management, doctor appointment scheduling, HD video consultation, and digital e-prescription platform built for clinics and health startups.',
+      features: [
+        'Online/in-clinic slot booking with automated WhatsApp appointment reminders.',
+        'Unified doctor EHR workspace with patient vitals, lab uploads, and PDF e-prescriptions.',
+        'Role-based access control for receptionists, doctors, pharmacy, and lab partners.',
+        'Encrypted records designed for multi-branch clinics in India and GCC.'
+      ]
+    },
+    resumeai: {
+      title: 'ResumeAI Pro – AI ATS Resume Optimizer SaaS',
+      client: 'Global Career Portals & Job Seekers',
+      type: 'AI SaaS (LLM Semantic Matching + PDF Engine)',
+      img: 'assets/fts-fleet-app.webp',
+      page: 'projects/resumeai-ats-optimizer.html',
+      summary: 'Monetizable AI resume builder and ATS keyword optimizer featuring semantic job-description scoring, AI bullet rewriting, and recruiter-ready PDF templates.',
+      features: [
+        'Instant ATS match score & missing-keyword diagnostics against any job posting.',
+        'LLM-powered bullet rewriter using OpenAI / Gemini API adapters.',
+        'Clean single & two-column ATS-safe PDF rendering with live preview.',
+        'Subscription paywall ready for Stripe & Razorpay recurring billing.'
+      ]
+    },
+    sportpulse: {
+      title: 'SportPulse – Live Cricket Telemetry & Analytics',
+      client: 'Sports Media & Tournament Organizers',
+      type: 'Flutter + WebSockets + Win Probability Engine',
+      img: 'assets/roadaider-app.webp',
+      page: 'projects/sportpulse-cricket-analytics.html',
+      summary: 'Real-time live cricket scoring platform delivering sub-second ball-by-ball commentary, custom wagon wheel charts, Manhattan graphs, and AI win probability.',
+      features: [
+        'Ultra-low latency WebSocket live score & wicket push alert pipeline.',
+        'Custom Flutter canvas wagon wheels, run-rate worms & player head-to-head stats.',
+        'Tournament scorer companion mode for local leagues and academies.',
+        'High-concurrency Redis fan-out architecture for peak match viewership.'
+      ]
+    },
+    motosaas: {
+      title: 'MotoSaaS – Automotive Dealership ERP & 3D Showroom',
+      client: 'Two-Wheeler & Car Dealership Groups',
+      type: 'Enterprise ERP + WebGL 3D Interactive Showroom',
+      img: 'assets/vimo-app.webp',
+      page: 'projects/motosaas-dealership-erp.html',
+      summary: 'End-to-end automotive dealership management ERP covering 3D interactive vehicle showcases, test-ride bookings, workshop job cards, spare parts inventory & GST/VAT billing.',
+      features: [
+        'Interactive WebGL 3D showroom with color/variant customization and EMI calculator.',
+        'Workshop service bay scheduling, technician job cards, and spare-parts tracking.',
+        'Automated WhatsApp service due reminders and digital invoice dispatch.',
+        'Multi-branch sales CRM with lead pipeline and conversion analytics.'
+      ]
+    },
+    turfmate: {
+      title: 'TurfMate – Sports Arena & Turf Slot Booking SaaS',
+      client: 'Football Turfs, Padel Clubs & Box Cricket Venues',
+      type: 'Flutter + Node.js + Redis Mutex Slot Engine',
+      img: 'assets/roadaider-app.webp',
+      page: 'projects/turfmate-booking-platform.html',
+      summary: 'Real-time sports venue & padel court slot booking platform featuring atomic Redis mutex slot locking, dynamic peak pricing, partner portal, and QR gate verification.',
+      features: [
+        'Zero double-booking slot engine using atomic Redis locks during weekend peaks.',
+        'Dynamic floodlight/weekend pricing, membership packs & split team payments.',
+        'Venue owner console for walk-in blocking, QR check-in & payout ledger.',
+        'Razorpay/UPI (India) & Apple Pay/Tap/Stripe (UAE/GCC) payment support.'
+      ]
+    },
+    electconnect: {
+      title: 'ElectConnect – Election Digital Platform & Voter GIS',
+      client: 'Election Campaign Committees & Observers',
+      type: 'Flutter + PostGIS + Encrypted Offline SQLite',
+      img: 'assets/ajman-taxi-app.webp',
+      page: 'projects/electconnect-voter-analytics.html',
+      summary: 'Constituency-scale voter analytics platform featuring sub-second phonetic trigram search across 300,000+ voters, polling booth PostGIS maps, and offline volunteer mobile app.',
+      features: [
+        'Sub-second phonetic trigram search indexing 300,000+ voter records.',
+        'Interactive Leaflet/PostGIS polling booth catchment maps & turnout telemetry.',
+        'AES-encrypted offline SQLite mobile app for field booth volunteers.',
+        'WhatsApp campaign broadcaster and real-time election-day reporting.'
+      ]
+    },
+    quickcart: {
+      title: 'QuickCart – Multi-Store Quick-Commerce Platform',
+      client: 'Regional Supermarkets & Retail Networks',
+      type: 'Native Kotlin Jetpack Compose + Redis Inventory',
+      img: 'assets/roadaider-app.webp',
+      page: 'projects/hyperlocal-quick-commerce.html',
+      summary: '15-minute hyperlocal grocery & retail ordering platform featuring geofenced dark-store routing, atomic Redis inventory reservation, and 60fps Jetpack Compose UI.',
+      features: [
+        'Geofenced 15-minute delivery polygon routing to nearest dark store.',
+        'Atomic Redis inventory reservation preventing flash-sale overselling.',
+        '100% Native Kotlin Jetpack Compose UI with Clean Architecture.',
+        'Multi-merchant split payment escrow and live rider OTP/photo POD.'
       ]
     }
   };

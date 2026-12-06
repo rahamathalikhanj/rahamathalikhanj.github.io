@@ -37,57 +37,57 @@
   <!-- JSON-LD Structured Data: Product & Breadcrumbs -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.rahamathalikhan.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://www.rahamathalikhan.com/#products-showcase"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "TurfMate Sports Arena & Turf Booking SaaS",
-            "item": "https://www.rahamathalikhan.com/products/sports-arena-turf-booking-platform.html"
-          }
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.rahamathalikhan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.rahamathalikhan.com/#products-showcase"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TurfMate Sports Arena & Turf Booking SaaS",
+          "item": "https://www.rahamathalikhan.com/products/sports-arena-turf-booking-platform.html"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.rahamathalikhan.com/products/sports-arena-turf-booking-platform.html#software",
+      "name": "TurfMate Sports Arena & Turf Booking SaaS",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "All-in-one sports arena and turf slot booking software featuring real-time calendar availability, court lighting automation, split payments, and venue owner mobile dashboard.",
+      "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.rahamathalikhan.com/#person",
+        "name": "Rahamath Alikhan J"
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.rahamathalikhan.com/products/sports-arena-turf-booking-platform.html#software",
-        "name": "TurfMate Sports Arena & Turf Booking SaaS",
-        "applicationCategory": "SportsApplication",
-        "operatingSystem": "Android, iOS, Web",
-        "description": "All-in-one sports arena and turf slot booking software featuring real-time calendar availability, court lighting automation, split payments, and venue owner mobile dashboard.",
-        "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
-        "author": {
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
           "@type": "Person",
-          "@id": "https://www.rahamathalikhan.com/#person",
           "name": "Rahamath Alikhan J"
         },
-        "offers": {
-          "@type": "Offer",
-          "price": "Custom Quote",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@type": "Person",
-            "name": "Rahamath Alikhan J"
-          }
-        }
+        "lowPrice": "300"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <!-- Google Fonts & Font Awesome Icons -->
@@ -188,7 +188,7 @@
         <div class="case-study-main">
           
           <div class="case-study-hero-img-box">
-            <img src="../assets/ajman-taxi-app.png" alt="Sports turf slot booking app showing court time grid and instant payment checkout" width="1200" height="630">
+            <img src="../assets/ajman-taxi-app.webp" alt="Sports turf slot booking app showing court time grid and instant payment checkout" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -337,6 +337,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

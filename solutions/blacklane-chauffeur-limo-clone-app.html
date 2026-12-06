@@ -36,7 +36,7 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -75,10 +75,10 @@
         "name": "Rahamath Alikhan J"
       },
       "offers": {
-        "@type": "Offer",
-        "price": "Custom Quote",
+        "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
     },
     {
@@ -89,7 +89,7 @@
           "name": "Have you built a live Blacklane-style limousine app before?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014Vimo Services (Singapore) and Sixth Limo (Dubai, UAE) are live production platforms we engineered."
+            "text": "Yes—Vimo Services (Singapore) and Sixth Limo (Dubai, UAE) are live production platforms we engineered."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Can we add hotel concierge and corporate travel desk portals?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014role-based web portals allow hotels and corporate travel admins to book and track VIP transfers in real time."
+            "text": "Yes—role-based web portals allow hotels and corporate travel admins to book and track VIP transfers in real time."
           }
         }
       ]
@@ -163,7 +163,7 @@
       <div class="case-study-layout">
         <div class="case-study-main">
           <div class="case-study-hero-img-box">
-            <img src="../assets/vimo-app.png" alt="Blacklane &amp; Wheely Clone Chauffeur &amp; Limo App white-label interface" width="1200" height="630">
+            <img src="../assets/vimo-app.webp" alt="Blacklane &amp; Wheely Clone Chauffeur &amp; Limo App white-label interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -288,6 +288,6 @@
       <p>&copy; 2026 Rahamath Alikhan J. All rights reserved. Senior Software Engineer &amp; Freelance Developer.</p>
     </div>
   </footer>
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

@@ -37,53 +37,53 @@
   <!-- JSON-LD Structured Data: Product & Breadcrumbs -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.rahamathalikhan.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://www.rahamathalikhan.com/#products-showcase"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Limousine Booking Software",
-            "item": "https://www.rahamathalikhan.com/products/limousine-chauffeur-booking-software.html"
-          }
-        ]
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.rahamathalikhan.com/products/limousine-chauffeur-booking-software.html#software",
-        "name": "Executive Limousine & Accessible Chauffeur Platform",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Android, iOS, Web",
-        "description": "Premium chauffeur mobile reservation platform featuring hourly booking, airport transfers, wheelchair-accessible vehicle allocation, HERE Maps geofenced toll pricing, and Stripe card saving.",
-        "image": "https://www.rahamathalikhan.com/assets/vimo-app.png",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.rahamathalikhan.com/#person",
-          "name": "Rahamath Alikhan J"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.rahamathalikhan.com/"
         },
-        "offers": {
-          "@type": "Offer",
-          "price": "Custom Quote",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock"
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.rahamathalikhan.com/#products-showcase"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Limousine Booking Software",
+          "item": "https://www.rahamathalikhan.com/products/limousine-chauffeur-booking-software.html"
         }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.rahamathalikhan.com/products/limousine-chauffeur-booking-software.html#software",
+      "name": "Executive Limousine & Accessible Chauffeur Platform",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "Premium chauffeur mobile reservation platform featuring hourly booking, airport transfers, wheelchair-accessible vehicle allocation, HERE Maps geofenced toll pricing, and Stripe card saving.",
+      "image": "https://www.rahamathalikhan.com/assets/vimo-app.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.rahamathalikhan.com/#person",
+        "name": "Rahamath Alikhan J"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <!-- Google Fonts & Font Awesome Icons -->
@@ -184,7 +184,7 @@
         <div class="case-study-main">
           
           <div class="case-study-hero-img-box">
-            <img src="../assets/vimo-app.png" alt="Executive limousine and accessible chauffeur booking application interface" width="1200" height="630">
+            <img src="../assets/vimo-app.webp" alt="Executive limousine and accessible chauffeur booking application interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -318,6 +318,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

@@ -36,7 +36,7 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -75,10 +75,10 @@
         "name": "Rahamath Alikhan J"
       },
       "offers": {
-        "@type": "Offer",
-        "price": "Custom Quote",
+        "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
     },
     {
@@ -97,7 +97,7 @@
           "name": "Does it support RTL Arabic and GCC currencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014full English/Arabic RTL support with AED, SAR, QAR, KWD, OMR, BHD, INR, and USD."
+            "text": "Yes—full English/Arabic RTL support with AED, SAR, QAR, KWD, OMR, BHD, INR, and USD."
           }
         }
       ]
@@ -163,7 +163,7 @@
       <div class="case-study-layout">
         <div class="case-study-main">
           <div class="case-study-hero-img-box">
-            <img src="../assets/roadaider-app.png" alt="Blinkit, Zepto &amp; InstaShop Clone Quick-Commerce App white-label interface" width="1200" height="630">
+            <img src="../assets/roadaider-app.webp" alt="Blinkit, Zepto &amp; InstaShop Clone Quick-Commerce App white-label interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -238,6 +238,6 @@
       <p>&copy; 2026 Rahamath Alikhan J. All rights reserved. Senior Software Engineer &amp; Freelance Developer.</p>
     </div>
   </footer>
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

@@ -37,57 +37,57 @@
   <!-- JSON-LD Structured Data: Product & Breadcrumbs -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.rahamathalikhan.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://www.rahamathalikhan.com/#products-showcase"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "On-Demand Food Delivery & Kitchen Dispatch Ecosystem",
-            "item": "https://www.rahamathalikhan.com/products/on-demand-food-delivery-multi-app-ecosystem.html"
-          }
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.rahamathalikhan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.rahamathalikhan.com/#products-showcase"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "On-Demand Food Delivery & Kitchen Dispatch Ecosystem",
+          "item": "https://www.rahamathalikhan.com/products/on-demand-food-delivery-multi-app-ecosystem.html"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.rahamathalikhan.com/products/on-demand-food-delivery-multi-app-ecosystem.html#software",
+      "name": "On-Demand Food Delivery & Kitchen Dispatch Ecosystem",
+      "applicationCategory": "FoodAndDrinkApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "Enterprise on-demand food & grocery delivery software ecosystem featuring 4 interconnected applications: Customer App, Restaurant Partner & Kitchen Console, Driver Partner App, and Master Admin Web Control.",
+      "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.rahamathalikhan.com/#person",
+        "name": "Rahamath Alikhan J"
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.rahamathalikhan.com/products/on-demand-food-delivery-multi-app-ecosystem.html#software",
-        "name": "On-Demand Food Delivery & Kitchen Dispatch Ecosystem",
-        "applicationCategory": "FoodAndDrinkApplication",
-        "operatingSystem": "Android, iOS, Web",
-        "description": "Enterprise on-demand food & grocery delivery software ecosystem featuring 4 interconnected applications: Customer App, Restaurant Partner & Kitchen Console, Driver Partner App, and Master Admin Web Control.",
-        "image": "https://www.rahamathalikhan.com/assets/ajman-taxi-app.png",
-        "author": {
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
           "@type": "Person",
-          "@id": "https://www.rahamathalikhan.com/#person",
           "name": "Rahamath Alikhan J"
         },
-        "offers": {
-          "@type": "Offer",
-          "price": "Custom Quote",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@type": "Person",
-            "name": "Rahamath Alikhan J"
-          }
-        }
+        "lowPrice": "300"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
 
   <!-- Google Fonts & Font Awesome Icons -->
@@ -188,7 +188,7 @@
         <div class="case-study-main">
           
           <div class="case-study-hero-img-box">
-            <img src="../assets/ajman-taxi-app.png" alt="On-demand food delivery multi-app ecosystem showing customer ordering UI, restaurant kitchen manager, and rider dispatch tracking" width="1200" height="630">
+            <img src="../assets/ajman-taxi-app.webp" alt="On-demand food delivery multi-app ecosystem showing customer ordering UI, restaurant kitchen manager, and rider dispatch tracking" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -345,6 +345,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

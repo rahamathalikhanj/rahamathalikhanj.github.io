@@ -36,7 +36,7 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -75,10 +75,10 @@
         "name": "Rahamath Alikhan J"
       },
       "offers": {
-        "@type": "Offer",
-        "price": "Custom Quote",
+        "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
     },
     {
@@ -89,7 +89,7 @@
           "name": "Does it support regional languages like Tamil, Hindi, Malayalam, or RTL Arabic?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014full UTF-8 multilingual fonts, district tagging, and RTL layout support are built in."
+            "text": "Yes—full UTF-8 multilingual fonts, district tagging, and RTL layout support are built in."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Can it handle sudden breaking-news traffic spikes without high server bills?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014Go microservices + Redis caching + Cloudflare R2 keep hosting costs low even under heavy viral load."
+            "text": "Yes—Go microservices + Redis caching + Cloudflare R2 keep hosting costs low even under heavy viral load."
           }
         }
       ]
@@ -163,7 +163,7 @@
       <div class="case-study-layout">
         <div class="case-study-main">
           <div class="case-study-hero-img-box">
-            <img src="../assets/ajman-taxi-app.png" alt="Inshorts, Way2News &amp; Dailyhunt Clone News App white-label interface" width="1200" height="630">
+            <img src="../assets/ajman-taxi-app.webp" alt="Inshorts, Way2News &amp; Dailyhunt Clone News App white-label interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -238,6 +238,6 @@
       <p>&copy; 2026 Rahamath Alikhan J. All rights reserved. Senior Software Engineer &amp; Freelance Developer.</p>
     </div>
   </footer>
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

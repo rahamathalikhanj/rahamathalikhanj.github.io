@@ -36,7 +36,7 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -75,10 +75,10 @@
         "name": "Rahamath Alikhan J"
       },
       "offers": {
-        "@type": "Offer",
-        "price": "Custom Quote",
+        "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
     },
     {
@@ -89,7 +89,7 @@
           "name": "Can you connect live international cricket APIs as well as custom local tournament scoring?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014we integrate commercial cricket data APIs and also provide an offline-capable local match scorer app."
+            "text": "Yes—we integrate commercial cricket data APIs and also provide an offline-capable local match scorer app."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Is the app built for both Android and iOS?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014single Flutter codebase supporting high-concurrency live match traffic on both platforms."
+            "text": "Yes—single Flutter codebase supporting high-concurrency live match traffic on both platforms."
           }
         }
       ]
@@ -163,7 +163,7 @@
       <div class="case-study-layout">
         <div class="case-study-main">
           <div class="case-study-hero-img-box">
-            <img src="../assets/roadaider-app.png" alt="Cricbuzz &amp; CricHeroes Clone Live Cricket App white-label interface" width="1200" height="630">
+            <img src="../assets/roadaider-app.webp" alt="Cricbuzz &amp; CricHeroes Clone Live Cricket App white-label interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -238,6 +238,6 @@
       <p>&copy; 2026 Rahamath Alikhan J. All rights reserved. Senior Software Engineer &amp; Freelance Developer.</p>
     </div>
   </footer>
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>

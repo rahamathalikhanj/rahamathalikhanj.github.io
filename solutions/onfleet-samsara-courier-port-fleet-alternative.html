@@ -36,7 +36,7 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -75,10 +75,10 @@
         "name": "Rahamath Alikhan J"
       },
       "offers": {
-        "@type": "Offer",
-        "price": "Custom Quote",
+        "@type": "AggregateOffer",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "lowPrice": "300"
       }
     },
     {
@@ -97,7 +97,7 @@
           "name": "Can Ominaigo integrate with our existing ERP or WMS?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014our .NET Core 8 Clean Architecture workers connect directly to SAP, Odoo, Zybo ERP, customs APIs, and webhooks."
+            "text": "Yes—our .NET Core 8 Clean Architecture workers connect directly to SAP, Odoo, Zybo ERP, customs APIs, and webhooks."
           }
         }
       ]
@@ -163,7 +163,7 @@
       <div class="case-study-layout">
         <div class="case-study-main">
           <div class="case-study-hero-img-box">
-            <img src="../assets/ajman-taxi-app.png" alt="Onfleet &amp; Samsara Alternative for Ports, Couriers &amp; 3PL white-label interface" width="1200" height="630">
+            <img src="../assets/ajman-taxi-app.webp" alt="Onfleet &amp; Samsara Alternative for Ports, Couriers &amp; 3PL white-label interface" width="1200" height="630">
           </div>
 
           <section class="case-study-section">
@@ -213,7 +213,7 @@
               </tr>
               <tr>
                 <th>Pricing Model</th>
-                <td>Samsara: Per-vehicle monthly contract &bull; Onfleet: \$550–\$1,265+/mo task limits &bull; <strong>Ominaigo: One-time build, \$0 per-driver SaaS fee</strong></td>
+                <td>Samsara: Per-vehicle monthly contract &bull; Onfleet: $550–$1,265+/mo task limits &bull; <strong>Ominaigo: One-time build, $0 per-driver SaaS fee</strong></td>
               </tr>
               <tr>
                 <th>Port Drayage &amp; Couriers</th>
@@ -288,6 +288,6 @@
       <p>&copy; 2026 Rahamath Alikhan J. All rights reserved. Senior Software Engineer &amp; Freelance Developer.</p>
     </div>
   </footer>
-  <script src="../script.js?v=10"></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>
