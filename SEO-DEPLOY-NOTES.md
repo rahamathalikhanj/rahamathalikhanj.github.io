@@ -3,7 +3,7 @@
 **Author:** Rahamath Alikhan J  
 **Professional Role:** Senior Software Engineer  
 **Location:** Madurai, Tamil Nadu, India (Serving Global Clients)  
-**Live Canonical Domain:** https://rahamathalikhanj.github.io/  
+**Live Canonical Domain:** https://www.rahamathalikhan.com/  
 **Last Updated:** November 2026  
 
 ---
@@ -87,7 +87,7 @@ Six standalone, crawlable product landing pages were engineered for turn-key sof
 ## 4. Technical SEO & Sitemap Verification
 
 - **Sitemap (`sitemap.xml`):** Contains all **13 canonical URLs** (Homepage + 6 Product Pages + 6 Project Case Studies).
-- **Robots (`robots.txt`):** Allows crawling across all sections and points to `https://rahamathalikhanj.github.io/sitemap.xml`.
+- **Robots (`robots.txt`):** Allows crawling across all sections and points to `https://www.rahamathalikhan.com/sitemap.xml`.
 - **HTML5 Landmarks & ARIA:** Validated across all 13 pages.
 - **Heading Hierarchy:** Exactly one `<h1>` per page, followed by semantic `<h2>` and `<h3>` tags.
 - **Image Optimization:** All images have explicit dimensions and descriptive keyword alt text.
